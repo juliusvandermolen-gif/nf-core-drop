@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=nf-core_testrun
+#SBATCH --job-name=nf-core_testrun_PCA_BB_Decoder
 #SBATCH --partition=short
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
