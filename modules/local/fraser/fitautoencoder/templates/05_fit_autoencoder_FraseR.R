@@ -27,7 +27,7 @@ implementation <- "$implementation"
 
 for(type in psiTypes){
     currentType(fds) <- type
-    q <- bestQ(fds, type)
+    q <- 2L
     verbose(fds) <- 3   # Add verbosity to the FRASER object
     fds <- fit(fds, q=q, type=type, iterations=15, implementation=implementation)
     fds <- saveFraserDataSet(fds)
