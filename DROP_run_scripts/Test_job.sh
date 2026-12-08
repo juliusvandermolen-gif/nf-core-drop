@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=nf-core_testrun_PCA1
+#SBATCH --job-name=nf-core_testrun_PCA2
 #SBATCH --partition=short
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
@@ -35,7 +35,5 @@ nextflow run "$PIPELINE" \
     -qs 4 \
     --ae_skip --mae_skip \
     --as_implementation $METHOD \
-    --as_use_grid_search_to_obtain_q \
-    --as_max_tested_dimension_proportion 4 \
     --outdir "$BASE/output/FRASER2/testdata_$METHOD" \
     -resume
