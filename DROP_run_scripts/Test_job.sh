@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=nf-core_testrun_PCA-BB-Decoder1
+#SBATCH --job-name=nf-core_testrun_pca
 #SBATCH --partition=short
 #SBATCH --cpus-per-task=8
 #SBATCH --mem=32G
@@ -16,7 +16,7 @@ TMP_RUN=$BASE/drop_tmp  #Temporary files where some are deleted after run
 CONTAINERS=$BASE/containers #Container stores software image(.img). Sort of mini Linux system where R and FRASER is stored
 SINGULARITY_MODULE="container/singularity/3.11.4/gcc.8.5.0" #Module path singularity
 CONDA_ENV="$BASE/conda_envs/nf-core-25-10"  #Conda env path
-METHOD="PCA-BB-Decoder"
+METHOD="PCA"
 
 #Load software and environment
 module load "$SINGULARITY_MODULE"
