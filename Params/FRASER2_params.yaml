@@ -1,0 +1,28 @@
+# Input / reference
+input: "<pad/naar/samplesheet.tsv>"  
+outdir: "<absoluut/pad/naar/output>"
+genome: "hg38"
+gene_annotation: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.104.gtf"
+as_fraser_version: "FRASER2"
+
+# Skipping pipelines and only running FRASER2
+ae_skip: true
+mae_skip: true
+
+# Group specifications which cohort to use from samplesheet(input)
+as_group: "group,group" #seperated by comma, e.g. "group1,group2"
+
+as_recount: false
+
+# Method used to fit model and correct for confounders
+as_implementation: "PCA-BB-Decoder" #PCA or PCA-BB-Decoder
+
+# Filter criteria for FRASER2
+as_fraser_version: "FRASER2"  # Uses Jaccard metric
+as_use_grid_search_to_obtain_q: false #Use OHT for finding q(dimension)
+as_min_expression_in_one_sample: 20
+as_quantile_min_expression: 10
+as_quantile_for_filtering: 0.75 # At least 25% of the samples need to have 10 or more reads for that intron
+as_min_delta_psi: 0.05  # At least 5% variation for that intron over sample
+as_delta_psi_cutoff: 0.1  # Cutoff for difference jaccard real and expected value
+as_padj_cutoff: 0.1
