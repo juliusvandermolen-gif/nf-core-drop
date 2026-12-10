@@ -3,14 +3,14 @@ input: "<pad/naar/samplesheet.tsv>"
 outdir: "<absoluut/pad/naar/output>"
 genome: "hg38"
 gene_annotation: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.104.gtf"
-as_fraser_version: "FRASER2"
+as_fraser_version: "FRASER2"  # Uses Jaccard metric
 
 # Skipping pipelines and only running FRASER2
 ae_skip: true
 mae_skip: true
 
 # Group specifications which cohort to use from samplesheet(input)
-as_group: "group,group" #seperated by comma, e.g. "group1,group2"
+as_groups: "group,group" #seperated by comma, e.g. "group1,group2"
 
 as_recount: false
 
@@ -18,7 +18,6 @@ as_recount: false
 as_implementation: "PCA-BB-Decoder" #PCA or PCA-BB-Decoder
 
 # Filter criteria for FRASER2
-as_fraser_version: "FRASER2"  # Uses Jaccard metric
 as_use_grid_search_to_obtain_q: false #Use OHT for finding q(dimension)
 as_min_expression_in_one_sample: 20
 as_quantile_min_expression: 10
