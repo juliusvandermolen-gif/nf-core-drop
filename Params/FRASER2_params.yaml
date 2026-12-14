@@ -2,7 +2,7 @@
 input: "<pad/naar/samplesheet.tsv>"  
 outdir: "<absoluut/pad/naar/output>"
 genome: "hg38"
-gene_annotation: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.104.gtf"
+gene_annotation: "/exports/sascstudent/jmvandermolen1/Gene_transfer_format(GTF)/gencode.v50.annotation.gtf.gz"
 as_fraser_version: "FRASER2"  # Uses Jaccard metric
 
 # Skipping pipelines and only running FRASER2
