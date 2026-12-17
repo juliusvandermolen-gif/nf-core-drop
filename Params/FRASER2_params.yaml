@@ -1,23 +1,25 @@
 # Input / reference
-input: "<pad/naar/samplesheet.tsv>"  
-outdir: "<absoluut/pad/naar/output>"
-genome: "hg38"
-gene_annotation: "/exports/sascstudent/jmvandermolen1/Gene_transfer_format(GTF)/gencode.v50.annotation.gtf.gz"
+input: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Samplesheet/FRASER2_samplesheet_24.tsv"  
+outdir: "/exports/sascstudent/jmvandermolen1/output/FRASER2/Testdata_runs"
+genome: "GRCh38"
+gene_annotation: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Params/GTF_yaml.yaml" #yaml file with path GTF(ensembl)
 as_fraser_version: "FRASER2"  # Uses Jaccard metric
 
 # Skipping pipelines and only running FRASER2
 ae_skip: true
 mae_skip: true
+as_skip: false
 
 # Group specifications which cohort to use from samplesheet(input)
-as_groups: "group,group" #seperated by comma, e.g. "group1,group2"
+as_groups: "Lymphocyte_R1_R2" #seperated by comma, e.g. "group1,group2"
 
 as_recount: false
 
 # Method used to fit model and correct for confounders
-as_implementation: "PCA-BB-Decoder" #PCA or PCA-BB-Decoder
+as_implementation: "PCA" #PCA or PCA-BB-Decoder
 
 # Filter criteria for FRASER2
+as_skip_filter: false
 as_use_grid_search_to_obtain_q: false #Use OHT for finding q(dimension)
 as_min_expression_in_one_sample: 20
 as_quantile_min_expression: 10
