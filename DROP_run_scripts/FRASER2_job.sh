@@ -1,5 +1,5 @@
 #!/bin/bash
-#SBATCH --job-name=FRASER2_24samples_nf_1
+#SBATCH --job-name=FRASER2_24samples_nf_2
 #SBATCH --partition="all"
 #SBATCH --dependency=singleton
 #SBATCH --cpus-per-task=2
