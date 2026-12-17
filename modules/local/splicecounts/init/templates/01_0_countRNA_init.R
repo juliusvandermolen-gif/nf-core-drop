@@ -22,7 +22,10 @@ workingDir <- "./"
 # Create initial FRASER object
 col_data <- fread(colDataFile)
 
-col_data\$strand <- 0L
+# Strand from samplesheet: no = 0, yes = 1, reverse = 2
+strand_map <- c(no = 0L, yes = 1L, reverse = 2L)
+col_data\$strand <- unname(strand_map[tolower(as.character(col_data\$strand))])
+if (anyNA(col_data\$strand)) stop("Missing or unknown STRAND value in samplesheet")
 
 fds <- FraserDataSet(colData = col_data,
                     workingDir = workingDir,

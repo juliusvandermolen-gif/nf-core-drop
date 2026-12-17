@@ -62,14 +62,15 @@ workflow ABERRANTSPLICING {
         .groupTuple()
         .tap { ch_group_files }
         .map { group, metas, bams, _bais ->
-            def header = ["sampleID\tbamFile\tpairedEnd"]
+            def header = ["sampleID\tbamFile\tpairedEnd\tstrand"]
             def lines = []
             def index = 0
             metas.each {
                 lines += [
                     metas[index].id,
                     bams[index].name,
-                    metas[index].paired_end ? "TRUE" : "FALSE"
+                    metas[index].paired_end ? "TRUE" : "FALSE",
+                    metas[index].strand ?: "no"
                 ].join("\t")
                 index += 1
             }
