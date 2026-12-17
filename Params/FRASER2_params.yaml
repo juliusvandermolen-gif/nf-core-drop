@@ -3,6 +3,8 @@ input: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Samplesheet/F
 outdir: "/exports/sascstudent/jmvandermolen1/output/FRASER2/Testdata_runs"
 genome: "GRCh38"
 gene_annotation: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Params/GTF_yaml.yaml" #yaml file with path GTF(ensembl)
+ncbi_fasta: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.dna.primary_assembly.fa"
+ncbi_fai: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.dna.primary_assembly.fa.fai"
 as_fraser_version: "FRASER2"  # Uses Jaccard metric
 
 # Skipping pipelines and only running FRASER2
