@@ -7,8 +7,8 @@
 #SBATCH --time=24:00:00
 #SBATCH --mail-user="j.m.van_der_molen@lumc.nl"
 #SBATCH --mail-type="ALL"
-#SBATCH --output=/exports/sascstudent/jmvandermolen1/Logs/FRASER_logs/%x_%j.out
-#SBATCH --error=/exports/sascstudent/jmvandermolen1/Logs/FRASER_logs/%x_%j.err
+#SBATCH --output=/exports/sascstudent/jmvandermolen1/Logs/FRASER_logs/%x_%j_2.out
+#SBATCH --error=/exports/sascstudent/jmvandermolen1/Logs/FRASER_logs/%x_%j_2.err
 
 #Extracting pipeline step from argument
 PHASE="${1:-}"
