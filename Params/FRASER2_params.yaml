@@ -1,6 +1,6 @@
 # Input / reference
 input: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Samplesheet/FRASER2_samplesheet_24.tsv"  
-outdir: "/exports/sascstudent/jmvandermolen1/output/FRASER2/Testdata_runs"
+outdir: "/exports/sascstudent/jmvandermolen1/output/FRASER2/Testdata_runs/run_name_1"
 genome: "GRCh38"
 gene_annotation: "/exports/sascstudent/jmvandermolen1/Developer/nf-core-drop/Params/GTF_yaml.yaml" #yaml file with path GTF(ensembl)
 ncbi_fasta: "/exports/sascstudent/jmvandermolen1/107432-004/Homo_sapiens.GRCh38.dna.primary_assembly.fa"
